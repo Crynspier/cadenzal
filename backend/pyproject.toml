@@ -1,0 +1,30 @@
+[project]
+name = "cadenzal-backend"
+version = "0.1.0"
+description = "Local-first MIR analysis and multi-source audio backend for Cadenzal"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "python-multipart>=0.0.12",
+  "pydantic>=2.10.0",
+  "numpy>=2.0.0",
+  "scipy>=1.14.0",
+  "librosa>=0.10.2",
+  "soundfile>=0.12.1",
+  "yt-dlp[default]>=2025.1.0",
+  "ytmusicapi>=1.9.0",
+  "httpx>=0.27.0",
+  "aiofiles>=24.1.0",
+  "mutagen>=1.47.0",
+  "imageio-ffmpeg>=0.6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

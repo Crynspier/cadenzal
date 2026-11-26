@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-ground: #0e0e0d;
+    --bg-bay: #131311;
+    --bg-elevated: #1b1a17;
+    --ink-primary: #f2efe9;
+    --ink-secondary: #928e85;
+    --ink-muted: #5a5750;
+    --rule: #272522;
+    --signal: #e84828;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-ground);
+    color: var(--ink-primary);
+    overflow-x: hidden;
+  }
+
+  .font-serif-display {
+    font-family: "Instrument Serif", Georgia, serif;
+    text-wrap: pretty;
+  }
+
+  .font-mono-tech {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Tactile console fader */
+input[type="range"].console-fader {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: var(--rule);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].console-fader::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 18px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--ink-primary) 0%, var(--ink-secondary) 100%);
+  border: 1px solid var(--bg-ground);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+  transition: transform 0.1s ease;
+}
+
+input[type="range"].console-fader::-webkit-slider-thumb:hover {
+  transform: scaleY(1.08);
+}
+
+input[type="range"].console-fader:focus-visible::-webkit-slider-thumb {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+}
+
+/* Compact square color swatch input */
+input[type="color"].swatch-input {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="color"].swatch-input::-webkit-color-swatch-wrapper {
+  padding: 2px;
+}
+
+input[type="color"].swatch-input::-webkit-color-swatch {
+  border: none;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rule);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}

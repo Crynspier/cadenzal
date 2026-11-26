@@ -1,0 +1,17 @@
+{
+  "name": "Cadenzal",
+  "short_name": "Cadenzal",
+  "description": "Unbounded acoustic architecture — stereo- and vocal-aware infinite music player & harmonic canonizer.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e0e0d",
+  "theme_color": "#0e0e0d",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
