@@ -24,7 +24,7 @@ Cadenzal runs **100% in your browser** with zero backend required—drop local a
 Open **[crynspier.github.io/cadenzal](https://crynspier.github.io/cadenzal/)**, drop any audio file (`MP3`, `WAV`, `FLAC`, `M4A`, `OGG`, `Opus`), or pick a track from **Audius**.
 
 ### Option 2 — Local Full Mode (Adds YouTube Music, `yt-dlp` & MP3 Export)
-Requires **Python 3.11+** and **Node.js 20+** (*FFmpeg is bundled automatically via `imageio-ffmpeg`*).
+Requires **Python 3.11+** and **Node.js 22.12+** (or **20.19+** for dev/build; Vitest requires 22.12+; *FFmpeg is bundled automatically via `imageio-ffmpeg`*).
 
 ```powershell
 # Windows (PowerShell)
